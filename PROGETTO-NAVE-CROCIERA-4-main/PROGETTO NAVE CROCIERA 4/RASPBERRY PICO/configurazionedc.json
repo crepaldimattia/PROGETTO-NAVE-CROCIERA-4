@@ -1,0 +1,5 @@
+{
+  "IP_SERVER": "127.0.0.1",
+  "PORTA_SERVER": 9090,
+  "TEMPO_RILEVAZIONE": 5
+}
